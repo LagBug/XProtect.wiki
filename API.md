@@ -29,4 +29,9 @@ Lastly, there are some events which you can use.
 public void onComplete(PlayerCompleteCaptchaEvent e) {
          Player p = e.getPlayer();
 }
+
+@EventListener
+public void onFail(PlayerFailCaptchaEvent e) {
+         Player p = e.getPlayer();
+}
 ```
