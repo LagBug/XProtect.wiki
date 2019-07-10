@@ -1,12 +1,10 @@
-This plugin contains an API to let other developers extend its functionality.
-
-# Usage
+# Initializing
 Firstly, we need to initialize the API.
 ```java
 CaptchaAPI api = new CaptchaAPI();
 ```
-
-Then, we can use any of the following methods:
+# Methods
+After initializing the API, there are a few methods that you can use.
 
 ```java
 public List<Captcha> getAvailableCaptchas() {
@@ -21,8 +19,8 @@ public List<OfflinePlayer> getVerified() {
 	return plugin.getVerified();
 }
 ```
-
-Lastly, there are some events which you can use.
+# Events
+There are specific events which you can use as well.
 
 ```java
 @EventListener
