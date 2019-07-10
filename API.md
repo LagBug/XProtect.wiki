@@ -3,9 +3,11 @@ This plugin contains an API to let other developers extend its functionality.
 # Usage
 Firstly, we need to initialize the API.
 ```java
- CaptchaAPI api = new CaptchaAPI();```
+ CaptchaAPI api = new CaptchaAPI();
+```
 
-Then, we can use any of these methods
+Then, we can use any of the following methods
+
 ```java
 	public List<Captcha> getAvailableCaptchas() {
 		return plugin.getCaptchas();
