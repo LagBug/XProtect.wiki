@@ -15,6 +15,6 @@ Other than the permission of each command above, there are other permissions for
 
 | Permission| Description |
 | ------------- | ------------- |
-| `capthca.*` | Basically gives all of the permissions |
+| `captcha.*` | Basically gives all of the permissions |
 | `capthca.bypass` | Bypasses the captcha test on join |
-| `capthca.notify` | Get notified when a player completes/fails a test |
+| `captcha.notify` | Get notified when a player completes/fails a test |
