@@ -12,4 +12,4 @@ A list of all the available actions this plugin includes, with a description of 
 | `PLAYER_COMMAND` | Force the player to run a command |
 | `BUNGEECORD` | Send the player to a specified Bungeecord server |
 
-An example would be: > "BLACKLIST;;&c> &7You have been detected as a potential bot"
+An example would be: **"BLACKLIST;;&c> &7You have been detected as a potential bot"**
